@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "rolldice": {
+      "type": "http",
+      "url": "https://rolldice.ausbizconsulting.com.au/api/mcp"
+    },
+    "github": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${input:github_token}"
+      }
+    }
+  }
+}
