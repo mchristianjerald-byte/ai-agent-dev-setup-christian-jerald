@@ -1,0 +1,14 @@
+# Environment variables
+.env
+.env.local
+
+# Node
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE (keep .vscode/mcp.json but ignore other VS Code files)
+.vscode/*
+!.vscode/mcp.json
