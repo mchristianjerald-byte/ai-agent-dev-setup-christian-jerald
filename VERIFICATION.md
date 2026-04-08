@@ -17,7 +17,6 @@ This document provides proof that all development tools and MCP servers are prop
 v22.18.0
 ```
 
-> 📸 *TODO: Add screenshot of terminal showing node --version output*
 
 ---
 
@@ -31,7 +30,6 @@ v22.18.0
 git version 2.53.0.windows.2
 ```
 
-> 📸 *TODO: Add screenshot of terminal showing git --version output*
 
 ---
 
@@ -41,7 +39,6 @@ git version 2.53.0.windows.2
 - **Copilot Extension:** Installed and active
 - **Agent Mode:** Enabled for MCP server interaction
 
-> 📸 *TODO: Add screenshot of VS Code showing Copilot extension active*
 
 ---
 
@@ -51,7 +48,6 @@ git version 2.53.0.windows.2
 **Test:** Prompted Copilot Agent Mode to roll dice  
 **Result:** Successfully received random dice roll results
 
-> 📸 *TODO: Add screenshot of Copilot Agent Mode using Rolldice MCP tool*
 
 ---
 
@@ -61,7 +57,6 @@ git version 2.53.0.windows.2
 **Test:** Prompted Copilot to list repositories  
 **Result:** Successfully retrieved repository information from GitHub
 
-> 📸 *TODO: Add screenshot of Copilot Agent Mode using GitHub MCP tool*
 
 ---
 
@@ -71,7 +66,6 @@ git version 2.53.0.windows.2
 **Test:** Prompted Copilot to query bootcamp curriculum  
 **Result:** Successfully retrieved bootcamp information
 
-> 📸 *TODO: Add screenshot of Copilot Agent Mode using Bootcamp AI Agent tool*
 
 ---
 
@@ -81,7 +75,6 @@ git version 2.53.0.windows.2
 **Test:** Prompted Copilot to check available booking slots  
 **Result:** Successfully retrieved calendar availability
 
-> 📸 *TODO: Add screenshot of Copilot Agent Mode using Calendar Booking tool*
 
 ---
 
@@ -94,7 +87,6 @@ git version 2.53.0.windows.2
 - Viewed commit history
 - Read file contents through MCP
 
-> 📸 *TODO: Add screenshot showing GitHub MCP server interacting with this repo*
 
 ---
 
@@ -106,7 +98,6 @@ Proper version control workflow demonstrated through meaningful commits:
 git log --oneline
 ```
 
-> 📸 *TODO: Add screenshot of git log showing 5+ meaningful commits*
 
 ---
 

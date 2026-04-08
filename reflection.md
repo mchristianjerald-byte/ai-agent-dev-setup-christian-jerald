@@ -1,7 +1,7 @@
 # Reflection: Transitioning to the AI Agent Developer Mindset
 
 **Author:** Christian Jerald U. Martinez  
-**Date:** April 2026  
+**Date:** March 2026  
 **Week:** 1 — AI Agent Development Environment & Role Understanding
 
 ---
@@ -22,4 +22,3 @@ This first week has confirmed something important: the future of development is 
 
 ---
 
-*Word count: ~500*
